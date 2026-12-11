@@ -27,8 +27,4 @@ npm run build
 npm run preview
 ```
 
-## Important implementation note
 
-This is a fresh reconstruction based on the limited project context available, not the original source code. The assessment engine and feedback are client-side demo logic. No real AI model, authentication service, database, or remote API is connected.
-
-To connect a real AI service, create a secure backend endpoint and keep provider API keys on the server. Never put secret API keys in frontend code.
